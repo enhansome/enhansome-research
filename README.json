@@ -42,7 +42,7 @@
                 "open_issues": 282,
                 "owner": "readthedocs",
                 "repo": "sphinx_rtd_theme",
-                "stars": 5118,
+                "stars": 5119,
                 "topics": [
                   "sphinx-doc",
                   "sphinx-theme"
@@ -305,11 +305,11 @@
                 "id": 9852918,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:44:00Z",
-                "open_issues": 280,
+                "last_commit": "2026-11-30T06:47:02Z",
+                "open_issues": 299,
                 "owner": "TryGhost",
                 "repo": "Ghost",
-                "stars": 55951,
+                "stars": 55959,
                 "topics": [
                   "blogging",
                   "cms",
@@ -505,7 +505,7 @@
                     "open_issues": 172,
                     "owner": "overleaf",
                     "repo": "overleaf",
-                    "stars": 18373,
+                    "stars": 18376,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -567,7 +567,7 @@
                 "open_issues": 15,
                 "owner": "jrjohansson",
                 "repo": "scientific-python-lectures",
-                "stars": 3663,
+                "stars": 3664,
                 "topics": []
               },
               "first_seen": "2026-08-28T10:26:16.843Z"
@@ -595,7 +595,7 @@
                 "open_issues": 131,
                 "owner": "fex-team",
                 "repo": "kityminder",
-                "stars": 4864,
+                "stars": 4865,
                 "topics": []
               },
               "first_seen": "2026-08-28T10:26:16.843Z"
@@ -828,7 +828,7 @@
                     "open_issues": 932,
                     "owner": "hakimel",
                     "repo": "reveal.js",
-                    "stars": 72649,
+                    "stars": 72647,
                     "topics": [
                       "presentations",
                       "slides",
@@ -853,7 +853,7 @@
                     "open_issues": 61,
                     "owner": "impress",
                     "repo": "impress.js",
-                    "stars": 38154,
+                    "stars": 38152,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -874,7 +874,7 @@
                     "open_issues": 42,
                     "owner": "imakewebthings",
                     "repo": "deck.js",
-                    "stars": 5417,
+                    "stars": 5416,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -916,7 +916,7 @@
                     "open_issues": 6,
                     "owner": "bespokejs",
                     "repo": "bespoke",
-                    "stars": 4790,
+                    "stars": 4789,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -937,7 +937,7 @@
                     "open_issues": 26,
                     "owner": "inspire-js",
                     "repo": "inspire.js",
-                    "stars": 1753,
+                    "stars": 1752,
                     "topics": [
                       "presentation",
                       "slidedeck",
@@ -1097,7 +1097,7 @@
                     "open_issues": 204,
                     "owner": "VundleVim",
                     "repo": "Vundle.vim",
-                    "stars": 23906,
+                    "stars": 23904,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -1110,11 +1110,11 @@
                 "id": 40997482,
                 "language": "Vim Script",
                 "license": "Vim",
-                "last_commit": "2026-11-28T19:24:28Z",
-                "open_issues": 1782,
+                "last_commit": "2026-11-29T18:30:47Z",
+                "open_issues": 1789,
                 "owner": "vim",
                 "repo": "vim",
-                "stars": 41317,
+                "stars": 41337,
                 "topics": [
                   "c",
                   "cross-platform",
@@ -1239,11 +1239,11 @@
                 "id": 1306004280,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T18:29:57Z",
+                "last_commit": "2026-11-29T19:32:03Z",
                 "open_issues": 0,
                 "owner": "tiptreesystems",
                 "repo": "lacuna-research-mcp",
-                "stars": 86,
+                "stars": 89,
                 "topics": [
                   "ai-agents",
                   "knowledge-graph",
@@ -1506,11 +1506,11 @@
                 "id": 75189212,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T15:50:29Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-29T22:05:08Z",
+                "open_issues": 3,
                 "owner": "jivoi",
                 "repo": "awesome-osint",
-                "stars": 31432,
+                "stars": 31454,
                 "topics": [
                   "awesome-list",
                   "osint",
@@ -1738,7 +1738,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T06:33:26.879Z",
+    "last_updated": "2026-11-30T07:13:54.269Z",
     "original_repository_info": {
       "archived": false,
       "description": ":seedling: a curated list of tools to help you with your research/life; I built a front end around this repo, please use the link below [I also maintain all the contents using the following website]",
@@ -1747,10 +1747,10 @@
       "language": null,
       "license": "CC-BY-SA-4.0",
       "last_commit": "2026-11-16T11:52:55Z",
-      "open_issues": 40,
+      "open_issues": 44,
       "owner": "emptymalei",
       "repo": "awesome-research",
-      "stars": 2843,
+      "stars": 2844,
       "topics": [
         "awesome",
         "awesome-list",
