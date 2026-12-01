@@ -63,7 +63,7 @@
                 "language": "HTML",
                 "license": "NOASSERTION",
                 "last_commit": "2024-07-26T18:14:36Z",
-                "open_issues": 74,
+                "open_issues": 79,
                 "owner": "sphinx-doc",
                 "repo": "alabaster",
                 "stars": 781,
@@ -162,7 +162,7 @@
                 "open_issues": 25,
                 "owner": "btford",
                 "repo": "write-good",
-                "stars": 5110,
+                "stars": 5111,
                 "topics": []
               },
               "first_seen": "2026-08-28T10:26:16.843Z"
@@ -183,7 +183,7 @@
                 "open_issues": 236,
                 "owner": "amperser",
                 "repo": "proselint",
-                "stars": 4605,
+                "stars": 4606,
                 "topics": [
                   "advice",
                   "knowledge",
@@ -305,11 +305,11 @@
                 "id": 9852918,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T06:47:02Z",
-                "open_issues": 299,
+                "last_commit": "2026-12-01T15:03:36Z",
+                "open_issues": 298,
                 "owner": "TryGhost",
                 "repo": "Ghost",
-                "stars": 55959,
+                "stars": 55965,
                 "topics": [
                   "blogging",
                   "cms",
@@ -450,7 +450,7 @@
                     "open_issues": 82,
                     "owner": "retext-project",
                     "repo": "retext",
-                    "stars": 2067,
+                    "stars": 2068,
                     "topics": [
                       "editor",
                       "markdown",
@@ -505,7 +505,7 @@
                     "open_issues": 172,
                     "owner": "overleaf",
                     "repo": "overleaf",
-                    "stars": 18376,
+                    "stars": 18381,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -534,11 +534,11 @@
                 "id": 658518,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T09:06:22Z",
-                "open_issues": 1272,
+                "last_commit": "2026-12-01T04:06:17Z",
+                "open_issues": 1277,
                 "owner": "ipython",
                 "repo": "ipython",
-                "stars": 16815,
+                "stars": 16816,
                 "topics": [
                   "closember",
                   "data-science",
@@ -567,7 +567,7 @@
                 "open_issues": 15,
                 "owner": "jrjohansson",
                 "repo": "scientific-python-lectures",
-                "stars": 3664,
+                "stars": 3665,
                 "topics": []
               },
               "first_seen": "2026-08-28T10:26:16.843Z"
@@ -825,10 +825,10 @@
                     "language": "JavaScript",
                     "license": "MIT",
                     "last_commit": "2026-09-30T19:38:13Z",
-                    "open_issues": 932,
+                    "open_issues": 934,
                     "owner": "hakimel",
                     "repo": "reveal.js",
-                    "stars": 72647,
+                    "stars": 72654,
                     "topics": [
                       "presentations",
                       "slides",
@@ -853,7 +853,7 @@
                     "open_issues": 61,
                     "owner": "impress",
                     "repo": "impress.js",
-                    "stars": 38152,
+                    "stars": 38154,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -891,8 +891,8 @@
                     "id": 1035184,
                     "language": "JavaScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-24T12:42:15Z",
-                    "open_issues": 40,
+                    "last_commit": "2026-11-30T19:06:39Z",
+                    "open_issues": 41,
                     "owner": "shower",
                     "repo": "shower",
                     "stars": 4879,
@@ -962,7 +962,7 @@
                     "open_issues": 8,
                     "owner": "marcolago",
                     "repo": "flowtime.js",
-                    "stars": 1343,
+                    "stars": 1342,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -1097,7 +1097,7 @@
                     "open_issues": 204,
                     "owner": "VundleVim",
                     "repo": "Vundle.vim",
-                    "stars": 23904,
+                    "stars": 23902,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T10:26:16.843Z"
@@ -1110,11 +1110,11 @@
                 "id": 40997482,
                 "language": "Vim Script",
                 "license": "Vim",
-                "last_commit": "2026-11-29T18:30:47Z",
+                "last_commit": "2026-11-30T22:23:54Z",
                 "open_issues": 1789,
                 "owner": "vim",
                 "repo": "vim",
-                "stars": 41337,
+                "stars": 41366,
                 "topics": [
                   "c",
                   "cross-platform",
@@ -1243,7 +1243,7 @@
                 "open_issues": 0,
                 "owner": "tiptreesystems",
                 "repo": "lacuna-research-mcp",
-                "stars": 89,
+                "stars": 92,
                 "topics": [
                   "ai-agents",
                   "knowledge-graph",
@@ -1510,7 +1510,7 @@
                 "open_issues": 3,
                 "owner": "jivoi",
                 "repo": "awesome-osint",
-                "stars": 31454,
+                "stars": 31497,
                 "topics": [
                   "awesome-list",
                   "osint",
@@ -1738,7 +1738,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T07:13:54.269Z",
+    "last_updated": "2026-12-01T15:09:57.329Z",
     "original_repository_info": {
       "archived": false,
       "description": ":seedling: a curated list of tools to help you with your research/life; I built a front end around this repo, please use the link below [I also maintain all the contents using the following website]",
@@ -1747,7 +1747,7 @@
       "language": null,
       "license": "CC-BY-SA-4.0",
       "last_commit": "2026-11-16T11:52:55Z",
-      "open_issues": 44,
+      "open_issues": 49,
       "owner": "emptymalei",
       "repo": "awesome-research",
       "stars": 2844,
